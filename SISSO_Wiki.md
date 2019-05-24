@@ -1,4 +1,4 @@
-Welcome to the SISSO wiki!
+
 
 ## List of published works using SISSO for materials discovery:
 
