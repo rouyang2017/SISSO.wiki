@@ -3,7 +3,8 @@
 * C. J. Bartel, C. Sutton, B. R. Goldsmith, R. Ouyang, C. B. Musgrave, L. M. Ghiringhelli, M. Scheffler, Sci. Adv. 5, eaav0693 (2019).  
 
 ### Topological Insulators
-* C. M. Acosta, R. Ouyang, A. Fazzio, M. Scheffler, L. M. Ghiringhelli, C. Carbogno, arXiv: 1805.10950 (2018).  
+* C. M. Acosta, R. Ouyang, A. Fazzio, M. Scheffler, L. M. Ghiringhelli, C. Carbogno, arXiv: 1805.10950 (2018). 
+* G. Cao, R. Ouyang, L. M. Ghiringhelli, M. Scheffler, H. Liu, C. Carbogno, Z. Zhang, arXiv:1808.04733v2 (2019).
 * J. Liu, H. Liu, G. Cao, Z. Zhou, arXiv:1808.04748v3 (2018).
 
 ### Catalysts
