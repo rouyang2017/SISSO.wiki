@@ -1,7 +1,4 @@
 
-
-## List of published works using SISSO for materials discovery:
-
 ### Perovskites
 * C. J. Bartel, C. Sutton, B. R. Goldsmith, R. Ouyang, C. B. Musgrave, L. M. Ghiringhelli, M. Scheffler, Sci. Adv. 5, eaav0693 (2019).  
 
