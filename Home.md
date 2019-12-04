@@ -1,8 +1,9 @@
 
-## List of published works using SISSO for materials discovery
+## Publications related to SISSO
 
 ### Perovskites
-* C. J. Bartel, C. Sutton, B. R. Goldsmith, R. Ouyang, C. B. Musgrave, L. M. Ghiringhelli, M. Scheffler, Sci. Adv. 5, eaav0693 (2019).  
+* C. J. Bartel, C. Sutton, B. R. Goldsmith, R. Ouyang, C. B. Musgrave, L. M. Ghiringhelli, M. Scheffler, Sci. Adv. 5, eaav0693 (2019).
+* R. Ouyang, Chem. Mater., submitted.  
 
 ### Topological Insulators
 * C. M. Acosta, R. Ouyang, A. Fazzio, M. Scheffler, L. M. Ghiringhelli, C. Carbogno, arXiv: 1805.10950 (2018). 
@@ -13,9 +14,12 @@
 * M. Andersen, S. V. Levchenko, M. Scheffler, K. Reuter, ACS Catal. 9, 2752 (2019).  
  
 ### Superconductors
-* S. R. Xie, G. R. Stewart, J. J. Hamlin, P. J. Hirschfeld, R. G. Hennig, arXiv:1905.06780 (2019).  
+* S. R. Xie, G. R. Stewart, J. J. Hamlin, P. J. Hirschfeld, R. G. Hennig, Phys. Rev. B 100, 174513 (2019).  
 
 ### Inorganic Crystalline Solids
 * C. J. Bartel, S. L. Millican, A. M. Deml, J. R. Rumptz, W. Tumas, A. W. Weimer, S. Lany, V. Stevanović, C. B. Musgrave, A. M. Holder, Nat. Commun. 9, 4168 (2018).  
+
+### 2D materials
+* G. R. Schleder, C. M. Acosta, A. Fazzio, ACS Appl. Mater. Interfaces, DOI: 10.1021/acsami.9b14530
 
 
