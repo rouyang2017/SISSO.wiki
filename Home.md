@@ -22,4 +22,8 @@
 ### 2D materials
 * G. R. Schleder, C. M. Acosta, A. Fazzio, ACS Appl. Mater. Interfaces, DOI: 10.1021/acsami.9b14530
 
+### Polymers
+* G. Pilania, C. N. Iverson, T. Lookman, B. L. Marrone, J. Chem. Inf. Model. DOI: 10.1021/acs.jcim.9b00807
+
+
 
