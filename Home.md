@@ -12,6 +12,7 @@
 
 ### Catalysts
 * M. Andersen, S. V. Levchenko, M. Scheffler, K. Reuter, ACS Catal. 9, 2752 (2019).  
+* S. Nayak, S. Bhattacharjee, J.-H. Choi, S.-C. Lee, J. Phys. Chem. A, DOI: 10.1021/acs.jpca.9b07569
  
 ### Superconductors
 * S. R. Xie, G. R. Stewart, J. J. Hamlin, P. J. Hirschfeld, R. G. Hennig, Phys. Rev. B 100, 174513 (2019).  
