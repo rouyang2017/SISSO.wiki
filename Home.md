@@ -1,9 +1,13 @@
 
 ## Publications related to SISSO
 
+### Reviews
+* G. R Schleder, A. C M Padilha, C. M Acosta, M. Costa, and A. Fazzio, J. Phys.: Mater. 2, 032001 (2019).
+* J. Schmidt, M. R. G. Marques, S. Botti, and M. A. L. Marques, NPJ Comput. Mater. 5, 83 (2019). 
+
 ### Perovskites
 * C. J. Bartel, C. Sutton, B. R. Goldsmith, R. Ouyang, C. B. Musgrave, L. M. Ghiringhelli, M. Scheffler, Sci. Adv. 5, eaav0693 (2019).
-* R. Ouyang, Chem. Mater., https://pubs.acs.org/doi/10.1021/acs.chemmater.9b04472.  
+* R. Ouyang, Chem. Mater. 32, 595 (2020).  
 
 ### Topological Insulators
 * C. M. Acosta, R. Ouyang, A. Fazzio, M. Scheffler, L. M. Ghiringhelli, C. Carbogno, arXiv: 1805.10950 (2018). 
@@ -12,7 +16,7 @@
 
 ### Catalysts
 * M. Andersen, S. V. Levchenko, M. Scheffler, K. Reuter, ACS Catal. 9, 2752 (2019).  
-* S. Nayak, S. Bhattacharjee, J.-H. Choi, S.-C. Lee, J. Phys. Chem. A, DOI: 10.1021/acs.jpca.9b07569
+* S. Nayak, S. Bhattacharjee, J.-H. Choi, S.-C. Lee, J. Phys. Chem. A, 124, 247 (2020).
 * Fung, Victor; Hu, Guoxiang; Sumpter, Bobby (2019): Electronic Band Contraction Induced Low Temperature Methane Activation on Metal Alloys. ChemRxiv. Preprint. https://doi.org/10.26434/chemrxiv.11369061.v1
  
 ### Superconductors
@@ -25,7 +29,7 @@
 * G. R. Schleder, C. M. Acosta, A. Fazzio, ACS Appl. Mater. Interfaces, DOI: 10.1021/acsami.9b14530
 
 ### Polymers
-* G. Pilania, C. N. Iverson, T. Lookman, B. L. Marrone, J. Chem. Inf. Model. DOI: 10.1021/acs.jcim.9b00807
+* G. Pilania, C. N. Iverson, T. Lookman, B. L. Marrone, J. Chem. Inf. Model. 59, 5013 (2019).
 
 
 
