@@ -17,7 +17,7 @@
 ### Catalysts
 * M. Andersen, S. V. Levchenko, M. Scheffler, K. Reuter, ACS Catal. 9, 2752 (2019).  
 * S. Nayak, S. Bhattacharjee, J.-H. Choi, S.-C. Lee, J. Phys. Chem. A, 124, 247 (2020).
-* Fung, Victor; Hu, Guoxiang; Sumpter, Bobby (2019): Electronic Band Contraction Induced Low Temperature Methane Activation on Metal Alloys. ChemRxiv. Preprint. https://doi.org/10.26434/chemrxiv.11369061.v1
+* V. Fung, G. Hu, B. Sumpter, J. Mater. Chem. A 8, 6057 (2020).
  
 ### Superconductors
 * S. R. Xie, G. R. Stewart, J. J. Hamlin, P. J. Hirschfeld, R. G. Hennig, Phys. Rev. B 100, 174513 (2019).  
