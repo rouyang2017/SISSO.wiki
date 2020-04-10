@@ -8,6 +8,7 @@
 ### Perovskites
 * C. J. Bartel, C. Sutton, B. R. Goldsmith, R. Ouyang, C. B. Musgrave, L. M. Ghiringhelli, M. Scheffler, Sci. Adv. 5, eaav0693 (2019).
 * R. Ouyang, Chem. Mater. 32, 595 (2020).  
+* S. R. Xie, P. Kotlarz, R. G. Hennig, J. C. Nino, Comput. Mater. Sci. 180, 109690 (2020).
 
 ### Topological Insulators
 * C. M. Acosta, R. Ouyang, A. Fazzio, M. Scheffler, L. M. Ghiringhelli, C. Carbogno, https://arxiv.org/abs/1805.10950 
