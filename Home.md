@@ -13,7 +13,7 @@
 ### Topological Insulators
 * C. M. Acosta, R. Ouyang, A. Fazzio, M. Scheffler, L. M. Ghiringhelli, C. Carbogno, https://arxiv.org/abs/1805.10950 
 * G. Cao, R. Ouyang, L. M. Ghiringhelli, M. Scheffler, H. Liu, C. Carbogno, Z. Zhang, Phys. Rev. Mater. 4, 034204 (2020).
-* J. Liu, H. Han, G. Cao, Z. Zhou, C. Sheng, H. Liu, J. Phys. D: Appl. Phys. 53, 315301 (2020).
+* J. Liu, G. Cao, Z. Zhou, H. Liu, https://arxiv.org/abs/1808.04748
 
 ### Catalysts
 * M. Andersen, S. V. Levchenko, M. Scheffler, K. Reuter, ACS Catal. 9, 2752 (2019).  
@@ -22,6 +22,9 @@
  
 ### Superconductors
 * S. R. Xie, G. R. Stewart, J. J. Hamlin, P. J. Hirschfeld, R. G. Hennig, Phys. Rev. B 100, 174513 (2019).  
+
+### Thermal Conductor
+* J. Liu, H. Han, G. Cao, Z. Zhou, C. Sheng, H. Liu, J. Phys. D: Appl. Phys. 53, 315301 (2020).
 
 ### Inorganic Crystalline Solids
 * C. J. Bartel, S. L. Millican, A. M. Deml, J. R. Rumptz, W. Tumas, A. W. Weimer, S. Lany, V. Stevanović, C. B. Musgrave, A. M. Holder, Nat. Commun. 9, 4168 (2018).  
