@@ -32,5 +32,8 @@
 ### Polymers
 * G. Pilania, C. N. Iverson, T. Lookman, B. L. Marrone, J. Chem. Inf. Model. 59, 5013 (2019).
 
+### Li-ion battery materials
+* M. Duquesnoy, T. Lombardo, M. Chouchane, E. Primo, A. A. Franco, http://doi.org/10.26434/chemrxiv.12473501.v1
+
 
 
