@@ -13,7 +13,7 @@
 ### Topological Insulators
 * C. M. Acosta, R. Ouyang, A. Fazzio, M. Scheffler, L. M. Ghiringhelli, C. Carbogno, https://arxiv.org/abs/1805.10950 
 * G. Cao, R. Ouyang, L. M. Ghiringhelli, M. Scheffler, H. Liu, C. Carbogno, Z. Zhang, Phys. Rev. Mater. 4, 034204 (2020).
-* J. Liu, H. Liu, G. Cao, Z. Zhou, https://arxiv.org/abs/1808.04748
+* J. Liu, H. Han, G. Cao, Z. Zhou, C. Sheng, H. Liu, J. Phys. D: Appl. Phys. 53, 315301 (2020).
 
 ### Catalysts
 * M. Andersen, S. V. Levchenko, M. Scheffler, K. Reuter, ACS Catal. 9, 2752 (2019).  
