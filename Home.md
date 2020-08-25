@@ -39,5 +39,8 @@
 ### Li-ion battery materials
 * M. Duquesnoy, T. Lombardo, M. Chouchane, E. Primo, A. A. Franco, http://doi.org/10.26434/chemrxiv.12473501.v1
 
+### Alloys
+* J. Xiong, S.-Q. Shi, T.-Y. Zhang, https://arxiv.org/abs/2008.08341 
+
 
 
