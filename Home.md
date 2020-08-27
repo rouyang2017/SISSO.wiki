@@ -20,6 +20,7 @@
 * S. Nayak, S. Bhattacharjee, J.-H. Choi, S.-C. Lee, J. Phys. Chem. A, 124, 247 (2020).
 * V. Fung, G. Hu, B. Sumpter, J. Mater. Chem. A 8, 6057 (2020).
 * T. Wang, J. Li, W. Shu, S. Hu, R. Ouyang, W.-X. Li, Chinese J. Chem. Phys. 33, 1 (2020). 
+* V. Fung, G. Hu, Z. Wu, D. Jiang, J. Phys. Chem. C https://doi.org/10.1021/acs.jpcc.0c04432 (2020).
 
 ### Superconductors
 * S. R. Xie, G. R. Stewart, J. J. Hamlin, P. J. Hirschfeld, R. G. Hennig, Phys. Rev. B 100, 174513 (2019).  
