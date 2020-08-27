@@ -32,7 +32,7 @@
 * C. J. Bartel, S. L. Millican, A. M. Deml, J. R. Rumptz, W. Tumas, A. W. Weimer, S. Lany, V. Stevanović, C. B. Musgrave, A. M. Holder, Nat. Commun. 9, 4168 (2018).  
 
 ### 2D materials
-* G. R. Schleder, C. M. Acosta, A. Fazzio, ACS Appl. Mater. Interfaces, DOI: 10.1021/acsami.9b14530
+* G. R. Schleder, C. M. Acosta, A. Fazzio, ACS Appl. Mater. Interfaces 12, 20149 (2020).
 
 ### Polymers
 * G. Pilania, C. N. Iverson, T. Lookman, B. L. Marrone, J. Chem. Inf. Model. 59, 5013 (2019).
