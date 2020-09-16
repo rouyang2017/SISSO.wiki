@@ -29,7 +29,7 @@
 ### Thermal Conductor
 * J. Liu, H. Han, G. Cao, Z. Zhou, C. Sheng, H. Liu, J. Phys. D: Appl. Phys. 53, 315301 (2020).
 
-### Inorganic Crystalline Solids
+### Gibbs energy of inorganic crystalline
 * C. J. Bartel, S. L. Millican, A. M. Deml, J. R. Rumptz, W. Tumas, A. W. Weimer, S. Lany, V. Stevanović, C. B. Musgrave, A. M. Holder, Nat. Commun. 9, 4168 (2018).  
 
 ### 2D materials
@@ -44,5 +44,7 @@
 ### Alloys
 * J. Xiong, S.-Q. Shi, T.-Y. Zhang, https://arxiv.org/abs/2008.08341 
 
+### Alloys
+* G. F. Giordano, L. C.S. Vieira, A. O. Gomes, R. M. de Carvalho, L. T. Kubota, A. Fazzio, G. R. Schleder, A. L. Gobbi, R. S. Lima, Fuel 285, 119072 (2021).
 
 
