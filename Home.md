@@ -44,7 +44,7 @@
 ### Alloys
 * J. Xiong, S.-Q. Shi, T.-Y. Zhang, https://arxiv.org/abs/2008.08341 
 
-### Alloys
+### Oil distillation
 * G. F. Giordano, L. C.S. Vieira, A. O. Gomes, R. M. de Carvalho, L. T. Kubota, A. Fazzio, G. R. Schleder, A. L. Gobbi, R. S. Lima, Fuel 285, 119072 (2021).
 
 
