@@ -26,8 +26,9 @@
 ### Superconductors
 * S. R. Xie, G. R. Stewart, J. J. Hamlin, P. J. Hirschfeld, R. G. Hennig, Phys. Rev. B 100, 174513 (2019).  
 
-### Thermal Conductor
+### Thermoelectric materials
 * J. Liu, H. Han, G. Cao, Z. Zhou, C. Sheng, H. Liu, J. Phys. D: Appl. Phys. 53, 315301 (2020).
+* Z. Zhou, G. Cao, J. Liu, H. Liu, npj Comput. Mater. 6, 149 (2020).
 
 ### Gibbs energy of inorganic crystalline
 * C. J. Bartel, S. L. Millican, A. M. Deml, J. R. Rumptz, W. Tumas, A. W. Weimer, S. Lany, V. Stevanović, C. B. Musgrave, A. M. Holder, Nat. Commun. 9, 4168 (2018).  
