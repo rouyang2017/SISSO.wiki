@@ -1,9 +1,5 @@
 
-## Publications related to SISSO (2018 ~ )
-
-### Reviews
-* G. R Schleder, A. C M Padilha, C. M Acosta, M. Costa, and A. Fazzio, J. Phys.: Mater. 2, 032001 (2019).
-* J. Schmidt, M. R. G. Marques, S. Botti, and M. A. L. Marques, NPJ Comput. Mater. 5, 83 (2019). 
+## Publications with SISSO (2018 ~ )
 
 ### Perovskites
 * C. J. Bartel, C. Sutton, B. R. Goldsmith, R. Ouyang, C. B. Musgrave, L. M. Ghiringhelli, M. Scheffler, Sci. Adv. 5, eaav0693 (2019).
@@ -21,7 +17,8 @@
 * V. Fung, G. Hu, B. Sumpter, J. Mater. Chem. A 8, 6057 (2020).
 * T. Wang, J. Li, W. Shu, S. Hu, R. Ouyang, W.-X. Li, Chinese J. Chem. Phys. 33, 1 (2020). 
 * V. Fung, G. Hu, Z. Wu, D. Jiang, J. Phys. Chem. C https://doi.org/10.1021/acs.jpcc.0c04432 (2020).
-* Z.-K. Han, D. Sarker, R. Ouyang, Y. Gao, S. V. Levchenko, https://arxiv.org/abs/2005.14422
+* Z.-K. Han, D. Sarker, R. Ouyang, Y. Gao, S. V. Levchenko, https://arxiv.org/abs/2005.14422.
+* M. Deimel, K. Reuter, M. Andersen, ACS Catal. 10, 13729 (2020).
 
 ### Superconductors
 * S. R. Xie, G. R. Stewart, J. J. Hamlin, P. J. Hirschfeld, R. G. Hennig, Phys. Rev. B 100, 174513 (2019).  
@@ -39,8 +36,9 @@
 ### Polymers
 * G. Pilania, C. N. Iverson, T. Lookman, B. L. Marrone, J. Chem. Inf. Model. 59, 5013 (2019).
 
-### Li-ion battery materials
+### Battery materials
 * M. Duquesnoy, T. Lombardo, M. Chouchane, E. Primo, A. A. Franco, http://doi.org/10.26434/chemrxiv.12473501.v1
+* M. Duquesnoy, T. Lombardo, M. Chouchane, E. N. Primo, A. A.Franco, J. Power Sources 480, 229103 (2020).
 
 ### Alloys
 * J. Xiong, S.-Q. Shi, T.-Y. Zhang, https://arxiv.org/abs/2008.08341 
