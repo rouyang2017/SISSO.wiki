@@ -37,13 +37,17 @@
 * G. Pilania, C. N. Iverson, T. Lookman, B. L. Marrone, J. Chem. Inf. Model. 59, 5013 (2019).
 
 ### Battery materials
-* M. Duquesnoy, T. Lombardo, M. Chouchane, E. Primo, A. A. Franco, http://doi.org/10.26434/chemrxiv.12473501.v1
 * M. Duquesnoy, T. Lombardo, M. Chouchane, E. N. Primo, A. A.Franco, J. Power Sources 480, 229103 (2020).
 
 ### Alloys
 * J. Xiong, S.-Q. Shi, T.-Y. Zhang, https://arxiv.org/abs/2008.08341 
 
+### Spinels
+* V. Kocevski, G. Pilania, B. P. Uberuaga, J. Mater. Chem. A 10.1039/d0ta09200b
+
 ### Oil distillation
 * G. F. Giordano, L. C.S. Vieira, A. O. Gomes, R. M. de Carvalho, L. T. Kubota, A. Fazzio, G. R. Schleder, A. L. Gobbi, R. S. Lima, Fuel 285, 119072 (2021).
 
+### Drug–membrane permeability
+* A. Dutta, J. Vreeken, L. M. Ghiringhelli, T. Bereau, https://arxiv.org/abs/2012.01766 
 
