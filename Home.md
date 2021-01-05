@@ -19,6 +19,7 @@
 * V. Fung, G. Hu, Z. Wu, D. Jiang, J. Phys. Chem. C https://doi.org/10.1021/acs.jpcc.0c04432 (2020).
 * Z.-K. Han, D. Sarker, R. Ouyang, Y. Gao, S. V. Levchenko, https://arxiv.org/abs/2005.14422.
 * M. Deimel, K. Reuter, M. Andersen, ACS Catal. 10, 13729 (2020).
+* W. Xu, M. Andersen, K. Reuter, ACS Catal. 11, 734 (2021).
 
 ### Superconductors
 * S. R. Xie, G. R. Stewart, J. J. Hamlin, P. J. Hirschfeld, R. G. Hennig, Phys. Rev. B 100, 174513 (2019).  
@@ -26,9 +27,6 @@
 ### Thermoelectric materials
 * J. Liu, H. Han, G. Cao, Z. Zhou, C. Sheng, H. Liu, J. Phys. D: Appl. Phys. 53, 315301 (2020).
 * Z. Zhou, G. Cao, J. Liu, H. Liu, npj Comput. Mater. 6, 149 (2020).
-
-### Gibbs energy of inorganic crystalline
-* C. J. Bartel, S. L. Millican, A. M. Deml, J. R. Rumptz, W. Tumas, A. W. Weimer, S. Lany, V. Stevanović, C. B. Musgrave, A. M. Holder, Nat. Commun. 9, 4168 (2018).  
 
 ### 2D materials
 * G. R. Schleder, C. M. Acosta, A. Fazzio, ACS Appl. Mater. Interfaces 12, 20149 (2020).
@@ -45,9 +43,9 @@
 ### Spinels
 * V. Kocevski, G. Pilania, B. P. Uberuaga, J. Mater. Chem. A 10.1039/d0ta09200b
 
-### Oil distillation
+### Others
+* C. J. Bartel, S. L. Millican, A. M. Deml, J. R. Rumptz, W. Tumas, A. W. Weimer, S. Lany, V. Stevanović, C. B. Musgrave, A. M. Holder, Nat. Commun. 9, 4168 (2018).  
 * G. F. Giordano, L. C.S. Vieira, A. O. Gomes, R. M. de Carvalho, L. T. Kubota, A. Fazzio, G. R. Schleder, A. L. Gobbi, R. S. Lima, Fuel 285, 119072 (2021).
-
-### Drug–membrane permeability
 * A. Dutta, J. Vreeken, L. M. Ghiringhelli, T. Bereau, https://arxiv.org/abs/2012.01766 
+* K. Zhang, J. Wang, Y. Huang, L.-Q. Chen, P. Ganesh, Y. Cao, npj Comput. Mater. 6, 198 (2020).
 
