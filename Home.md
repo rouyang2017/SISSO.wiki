@@ -37,9 +37,6 @@
 ### Battery materials
 * M. Duquesnoy, T. Lombardo, M. Chouchane, E. N. Primo, A. A.Franco, J. Power Sources 480, 229103 (2020).
 
-### Alloys
-* J. Xiong, S.-Q. Shi, T.-Y. Zhang, https://arxiv.org/abs/2008.08341 
-
 ### Spinels
 * V. Kocevski, G. Pilania, B. P. Uberuaga, J. Mater. Chem. A 10.1039/d0ta09200b
 
