@@ -20,6 +20,7 @@
 * Z.-K. Han, D. Sarker, R. Ouyang, Y. Gao, S. V. Levchenko, https://arxiv.org/abs/2005.14422.
 * M. Deimel, K. Reuter, M. Andersen, ACS Catal. 10, 13729 (2020).
 * W. Xu, M. Andersen, K. Reuter, ACS Catal. 11, 734 (2021).
+* W. Zhao, L. Chen, W. Zhang, J. Yang, J. Mater. Chem. A https://doi.org/10.1039/D0TA11144A (2021).
 
 ### Superconductors
 * S. R. Xie, G. R. Stewart, J. J. Hamlin, P. J. Hirschfeld, R. G. Hennig, Phys. Rev. B 100, 174513 (2019).  
@@ -33,6 +34,7 @@
 
 ### Polymers
 * G. Pilania, C. N. Iverson, T. Lookman, B. L. Marrone, J. Chem. Inf. Model. 59, 5013 (2019).
+* F. Jiang, N. Song, R. Ouyang, P. Ding, ACS Appl. Mater. Interfaces https://doi.org/10.1021/acsami.0c22702 (2021).
 
 ### Battery materials
 * M. Duquesnoy, T. Lombardo, M. Chouchane, E. N. Primo, A. A.Franco, J. Power Sources 480, 229103 (2020).
