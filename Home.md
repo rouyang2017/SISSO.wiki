@@ -21,6 +21,7 @@
 * M. Deimel, K. Reuter, M. Andersen, ACS Catal. 10, 13729 (2020).
 * W. Xu, M. Andersen, K. Reuter, ACS Catal. 11, 734 (2021).
 * W. Zhao, L. Chen, W. Zhang, J. Yang, J. Mater. Chem. A https://doi.org/10.1039/D0TA11144A (2021).
+* L. Foppa, L. M. Ghiringhelli, F. Girgsdies, M. Hashagen, P. Kube, M. Hävecker, S. J. Carey, A. Tarasov, P. Kraus, F. Rosowski, R. Schlögl, A. Trunschke, M. Scheffler, https://arxiv.org/abs/2102.08269 (2021).
 
 ### Superconductors
 * S. R. Xie, G. R. Stewart, J. J. Hamlin, P. J. Hirschfeld, R. G. Hennig, Phys. Rev. B 100, 174513 (2019).  
