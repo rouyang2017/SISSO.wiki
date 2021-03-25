@@ -20,7 +20,7 @@
 * Z.-K. Han, D. Sarker, R. Ouyang, A. Mazheika, Y. Gao, S. V. Levchenko, Nat. Commun. 12, 1833 (2021).
 * M. Deimel, K. Reuter, M. Andersen, ACS Catal. 10, 13729 (2020).
 * W. Xu, M. Andersen, K. Reuter, ACS Catal. 11, 734 (2021).
-* W. Zhao, L. Chen, W. Zhang, J. Yang, J. Mater. Chem. A https://doi.org/10.1039/D0TA11144A (2021).
+* W. Zhao, L. Chen, W. Zhang, J. Yang, J. Mater. Chem. A 9, 6547 (2021).
 * L. Foppa, L. M. Ghiringhelli, F. Girgsdies, M. Hashagen, P. Kube, M. Hävecker, S. J. Carey, A. Tarasov, P. Kraus, F. Rosowski, R. Schlögl, A. Trunschke, M. Scheffler, https://arxiv.org/abs/2102.08269 (2021).
 
 ### Superconductors
