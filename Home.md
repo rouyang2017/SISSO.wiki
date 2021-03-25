@@ -35,7 +35,7 @@
 
 ### Polymers
 * G. Pilania, C. N. Iverson, T. Lookman, B. L. Marrone, J. Chem. Inf. Model. 59, 5013 (2019).
-* F. Jiang, N. Song, R. Ouyang, P. Ding, ACS Appl. Mater. Interfaces https://doi.org/10.1021/acsami.0c22702 (2021).
+* F. Jiang, N. Song, R. Ouyang, P. Ding, ACS Appl. Mater. Interfaces 13, 7556 (2021).
 
 ### Battery materials
 * M. Duquesnoy, T. Lombardo, M. Chouchane, E. N. Primo, A. A.Franco, J. Power Sources 480, 229103 (2020).
