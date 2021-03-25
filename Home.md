@@ -16,7 +16,7 @@
 * S. Nayak, S. Bhattacharjee, J.-H. Choi, S.-C. Lee, J. Phys. Chem. A, 124, 247 (2020).
 * V. Fung, G. Hu, B. Sumpter, J. Mater. Chem. A 8, 6057 (2020).
 * T. Wang, J. Li, W. Shu, S. Hu, R. Ouyang, W.-X. Li, Chinese J. Chem. Phys. 33, 1 (2020). 
-* V. Fung, G. Hu, Z. Wu, D. Jiang, J. Phys. Chem. C https://doi.org/10.1021/acs.jpcc.0c04432 (2020).
+* V. Fung, G. Hu, Z. Wu, D. Jiang, J. Phys. Chem. C 124, 19571 (2020).
 * Z.-K. Han, D. Sarker, R. Ouyang, A. Mazheika, Y. Gao, S. V. Levchenko, Nat. Commun. 12, 1833 (2021).
 * M. Deimel, K. Reuter, M. Andersen, ACS Catal. 10, 13729 (2020).
 * W. Xu, M. Andersen, K. Reuter, ACS Catal. 11, 734 (2021).
