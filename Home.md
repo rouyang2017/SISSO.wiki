@@ -29,6 +29,7 @@
 ### Thermoelectric materials
 * J. Liu, H. Han, G. Cao, Z. Zhou, C. Sheng, H. Liu, J. Phys. D: Appl. Phys. 53, 315301 (2020).
 * Z. Zhou, G. Cao, J. Liu, H. Liu, npj Comput. Mater. 6, 149 (2020).
+* Y. Zhong, X. Hu, D. Sarker, Q. Xia, L. Xu, C. Yang, Z.-K. Han, S. V. Levchenko, J. Cui, https://arxiv.org/abs/2104.08033
 
 ### 2D materials
 * G. R. Schleder, C. M. Acosta, A. Fazzio, ACS Appl. Mater. Interfaces 12, 20149 (2020).
