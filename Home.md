@@ -23,6 +23,7 @@
 * W. Xu, M. Andersen, K. Reuter, ACS Catal. 11, 734 (2021).
 * W. Zhao, L. Chen, W. Zhang, J. Yang, J. Mater. Chem. A 9, 6547 (2021).
 * L. Foppa, L. M. Ghiringhelli, F. Girgsdies, M. Hashagen, P. Kube, M. Hävecker, S. J. Carey, A. Tarasov, P. Kraus, F. Rosowski, R. Schlögl, A. Trunschke, M. Scheffler, https://arxiv.org/abs/2102.08269 (2021).
+* M. Andersen, K. Reuter, Acc.Chem.Res. https://doi.org/10.1021/acs.accounts.1c00153
 
 ### Superconductors
 * S. R. Xie, G. R. Stewart, J. J. Hamlin, P. J. Hirschfeld, R. G. Hennig, Phys. Rev. B 100, 174513 (2019).  
@@ -50,4 +51,6 @@
 * G. F. Giordano, L. C.S. Vieira, A. O. Gomes, R. M. de Carvalho, L. T. Kubota, A. Fazzio, G. R. Schleder, A. L. Gobbi, R. S. Lima, Fuel 285, 119072 (2021).
 * A. Dutta, J. Vreeken, L. M. Ghiringhelli, T. Bereau, https://arxiv.org/abs/2012.01766 
 * K. Zhang, J. Wang, Y. Huang, L.-Q. Chen, P. Ganesh, Y. Cao, npj Comput. Mater. 6, 198 (2020).
+* Y. Mao, H. Yang, Y. Sheng, J. Wang, R. Ouyang, C. Ye,* J. Yang, W. Zhang, ACS Omega, https://doi.org/10.1021/acsomega.1c01517
+* P.-P. De Breuck, G. Hautier, G.-M. Rignanese, npj Comput. Mater. 7, 83 (2021).
 
