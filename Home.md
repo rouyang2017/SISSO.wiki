@@ -46,6 +46,9 @@
 ### Spinels
 * V. Kocevski, G. Pilania, B. P. Uberuaga, J. Mater. Chem. A 10.1039/d0ta09200b
 
+### Interfaces
+* J. J. Cartus, A. Jeindl, O. T. Hofmann, https://arxiv.org/abs/2107.00638
+
 ### Others
 * C. J. Bartel, S. L. Millican, A. M. Deml, J. R. Rumptz, W. Tumas, A. W. Weimer, S. Lany, V. Stevanović, C. B. Musgrave, A. M. Holder, Nat. Commun. 9, 4168 (2018).  
 * G. F. Giordano, L. C.S. Vieira, A. O. Gomes, R. M. de Carvalho, L. T. Kubota, A. Fazzio, G. R. Schleder, A. L. Gobbi, R. S. Lima, Fuel 285, 119072 (2021).
