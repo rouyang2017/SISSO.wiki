@@ -11,6 +11,7 @@
 * C. M. Acosta, R. Ouyang, A. Fazzio, M. Scheffler, L. M. Ghiringhelli, C. Carbogno, https://arxiv.org/abs/1805.10950 
 * G. Cao, R. Ouyang, L. M. Ghiringhelli, M. Scheffler, H. Liu, C. Carbogno, Z. Zhang, Phys. Rev. Mater. 4, 034204 (2020).
 * J. Liu, G. Cao, Z. Zhou, H. Liu, J. Phys.: Condens. Matter, https://doi.org/10.1088/1361-648X/abba8d
+* G. R. Schleder, B. Focassio, A. Fazzio, https://arxiv.org/abs/2107.07028 (2021).
 
 ### Catalysts
 * M. Andersen, S. V. Levchenko, M. Scheffler, K. Reuter, ACS Catal. 9, 2752 (2019).  
