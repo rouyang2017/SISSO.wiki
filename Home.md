@@ -1,5 +1,5 @@
 
-## Publications with SISSO (2018.8 ~ 2021.7 )
+## Publications with SISSO (2018.8 ~ 2021.8 )
 
 ### Perovskites
 * C. J. Bartel, C. Sutton, B. R. Goldsmith, R. Ouyang, C. B. Musgrave, L. M. Ghiringhelli, M. Scheffler, Sci. Adv. 5, eaav0693 (2019).
